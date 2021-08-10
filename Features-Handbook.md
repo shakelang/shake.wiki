@@ -1,3 +1,5 @@
+![Shake Docs Header][assets/shake/logo/docs/header]
+
 ## 1. Operators
 ### 1.0 Mathematical operators
 
@@ -198,5 +200,8 @@ They can also be written inline
 ```java
 do { doSomething(); } while ( condition );
 ```
+
+<!-- Shake WIKI Variables -->
+[assets/shake/logo/docs/header]: https://github.com/shake-lang/shake/blob/assets/shake/logo/docs/docs-header-x1024.png
 
 
