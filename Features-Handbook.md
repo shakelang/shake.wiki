@@ -1,9 +1,11 @@
 ![Shake Docs Header][assets/shake/logo/docs/header]
 
 ## 1. Operators
+
 ### 1.0 Mathematical operators
 
 Standard Calculations
+
 ```java
 10 + 10 // plus
 10 – 10 // minus
@@ -13,11 +15,11 @@ Standard Calculations
 ```
 
 **Priorities** _(From highest to lowest)_:
+
 1. brackets
 2. square
 3. multiply, divide
 4. plus, minus
-
 
 Brackets are processed prioritised.
 
@@ -38,6 +40,7 @@ To compare different values we have 5 comparison operators
 ```
 
 You can use them like that
+
 ```java
 10 > 9 // Will return true because 10 is bigger than 9
 10 > 10 // Will return false because 10 is not bigger than 10
@@ -52,8 +55,9 @@ There are 3 boolean operators to concatunate booleans
 ^ // xor operator returns true if just one, but not two of both provided values, is true
 && // and operator only returns true if both provided values are true 
 ```
- 
+
 ## 2. Variables
+
 ### 2.0 Variable Initialization
 
 There are two ways that are fine and do basically the same
@@ -76,7 +80,7 @@ There are a few basic variable types integrated in the compiler
 
 | Type | Size | Description |
 |-|-|-|
-| byte | 1 byte	| Stores whole numbers from -128 to 127 |
+| byte | 1 byte | Stores whole numbers from -128 to 127 |
 | short | 2 bytes | Stores whole numbers from -32,768 to 32,767 |
 | int |4 bytes | Stores whole numbers from -2,147,483,648 to 2,147,483,647 |
 | long | 8 bytes | Stores whole numbers from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 |
@@ -85,7 +89,6 @@ There are a few basic variable types integrated in the compiler
 | boolean | 1 bit | Stores true or false values |
 | char | 2 bytes | Stores a single character/letter or ASCII values |
 
-
 ### 2.1 Complex data types
 
 Complex data types can store more than just a number, they can store multiple values. They are base of the object oriented programming
@@ -93,7 +96,6 @@ Complex data types can store more than just a number, they can store multiple va
 | Type | Description |
 |-|-|
 | String | Strings store text, text is no simple data, it is stored in a complex data type. |
-
 
 ### 2.2 Variable Assignments
 
@@ -115,6 +117,7 @@ i **= 3 // Power variable
 ```
 
 Boolean Assignments
+
 ```java
 bool1 |= bool2 // Saves into bool1 if either bool1 or bool2 is true
 bool1 &= bool2 // Saves into bool1 if bool1 and bool2 are both true
@@ -122,19 +125,19 @@ bool1 ^= bool2 // Saves into bool1 if either bool1 or bool2, but not both, are t
 ```
 
 ### 2.3 Constants
+
 Constants are basically variables with fixed values
-You can use a standard variable initialization with the final 
+You can use a standard variable initialization with the final
 keyword before.
-Constants need a value when they are initialized because you can’t 
+Constants need a value when they are initialized because you can’t
 assign a value later
 
 ```java
 final int i = 0
 ```
 
-DO NOT use this syntax with var, the compiler will process 
-it, but it is bad Syntax, just remove the var keyword in 
-this case 
+DO NOT use this syntax with var, the compiler will process
+it, but it is bad Syntax, just remove the var keyword int this case
 
 ```java
 final var i : int = 0 // << Bad Syntax
@@ -144,7 +147,7 @@ const i : int = 0 // << Better Syntax
 ## 3 Statements
 
 3.0 if-else Statement
-An if-statement needs a boolean input and executes an action if the 
+An if-statement needs a boolean input and executes an action if the
 boolean value is true
 
 ```java
@@ -158,7 +161,7 @@ if ( condition ) { … }
 else { … }
 ```
 
-If the code the if-statement should execute is just one line long, you 
+If the code the if-statement should execute is just one line long, you
 can also write them inline
 
 ```java
@@ -167,6 +170,7 @@ else doSomethingElse();
 ```
 
 You can also chain if-statements
+
 ```java
 if ( condition ) { … }
 else if ( condition ) { … }
@@ -174,7 +178,8 @@ else { … }
 ```
 
 ### 3.2 While-Loops
-While loops are the first basic loops. They just get a condition and 
+
+While loops are the first basic loops. They just get a condition and
 execute as long as the condition is true
 
 ```java
@@ -187,8 +192,8 @@ They can also be written inline
 while ( condition ) doSomething();
 ```
 
-
 ### 3.3 Do-While-Loops
+
 Do-While are much like while loops, but they execute once before the condition is checked
 
 ```java
@@ -203,5 +208,3 @@ do { doSomething(); } while ( condition );
 
 <!-- Shake WIKI Variables -->
 [assets/shake/logo/docs/header]: https://github.com/shake-lang/shake/blob/assets/shake/logo/docs/docs-header-x1024.png
-
-
