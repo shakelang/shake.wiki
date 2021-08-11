@@ -203,8 +203,23 @@ do { ... } while ( condition );
 They can also be written inline
 
 ```java
-do { doSomething(); } while ( condition );
+do doSomething(); while ( condition );
+```
+
+### 3.4 For-Loops
+
+For loops are designed to loop with a counter. You can for
+example count to ten and run a function ten times
+
+```java
+for(int i = 0; i < 10; i++>) { ... }
+```
+
+They can also be written inline
+
+```java
+for(int i = 0; i < 10; i++>) doSomething();
 ```
 
 <!-- Shake WIKI Variables -->
-[assets/shake/logo/docs/header]: https://github.com/shake-lang/shake/blob/assets/shake/logo/docs/docs-header-x1024.png
+[assets/shake/logo/docs/header]: https://raw.githubusercontent.com/shake-lang/shake/assets/shake/logo/docs/docs-header-x1024.png
