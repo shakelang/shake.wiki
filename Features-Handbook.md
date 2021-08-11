@@ -177,7 +177,9 @@ else if ( condition ) { … }
 else { … }
 ```
 
-### 3.2 While-Loops
+### 3.2 Loops
+
+#### 3.2.0 While-Loops
 
 While loops are the first basic loops. They just get a condition and
 execute as long as the condition is true
@@ -192,7 +194,7 @@ They can also be written inline
 while ( condition ) doSomething();
 ```
 
-### 3.3 Do-While-Loops
+#### 3.2.1 Do-While-Loops
 
 Do-While are much like while loops, but they execute once before the condition is checked
 
@@ -206,7 +208,7 @@ They can also be written inline
 do doSomething(); while ( condition );
 ```
 
-### 3.4 For-Loops
+#### 3.2.2 For-Loops
 
 For loops are designed to loop with a counter. You can for
 example count to ten and run a function ten times
