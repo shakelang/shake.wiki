@@ -278,7 +278,23 @@ myFunction();
 You can also put the parameters inside the function call
 
 ```java
-println(42)
+println(42);
+```
+
+### 4.3 declaring function parameters
+
+You can declare function parameters in the brackets. There are also two styles, C-Style and JavaScript style.
+
+C-Style parameter declaration:
+
+```typescript
+function f(int i) { ... }
+```
+
+JavaScript-Style parameter declaration:
+
+```typescript
+function f(i : int) { ... }
 ```
 
 <!-- Shake WIKI Variables -->
