@@ -223,5 +223,63 @@ They can also be written inline
 for(int i = 0; i < 10; i++>) doSomething();
 ```
 
+## 4 Functions
+
+Functions can be written in two different styles. You can write them in a JavaScript style:
+
+```typescript
+function doSomething() { ... }
+```
+
+The other variant is to code them in a c-style:
+
+```java
+void doSomething() { ... }
+```
+
+### 4.1 Return types
+
+A function can has a declared return type. C-Style always
+declares a return-type. If your function returns an int for
+example the function declaration works like that in c-style
+
+```java
+int returningFunction() { ... }
+```
+
+...and in JavaScript-Style
+
+```typescript
+function returningFunction() : int { ... }
+```
+
+If a function returns nothing, it's type is `void`
+
+C-Style:
+
+```java
+void doSomething() { ... }
+```
+
+JavaScript-Style:
+
+```typescript
+function doSomething(): void { ... }
+```
+
+### 4.2 Function calls
+
+Function calls always work like that
+
+```java
+myFunction();
+```
+
+You can also put the parameters inside the function call
+
+```java
+println(42)
+```
+
 <!-- Shake WIKI Variables -->
 [assets/shake/logo/docs/header]: https://raw.githubusercontent.com/shake-lang/shake/assets/shake/logo/docs/docs-header-x1024.png
