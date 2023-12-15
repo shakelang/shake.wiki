@@ -298,4 +298,4 @@ function f(i : int) { ... }
 ```
 
 <!-- Shake WIKI Variables -->
-[assets/shake/logo/docs/header]: https://raw.githubusercontent.com/shake-lang/shake/assets/shake/logo/docs/docs-header-x1024.png
+[assets/shake/logo/docs/header]: https://assets.shakelang.com/shake/logo/docs/docs-header-x1024.png
